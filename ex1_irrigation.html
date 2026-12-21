@@ -1,0 +1,30 @@
+<form action="irrigation.php" method="post">
+  <label for="agriculteur">Agriculteur :</label>
+  <input type="text" id="agriculteur" name="agri" required><br>
+  <label for="mdp">Code de la pompe :</label>
+  <input type="password" id="mdp" name="mdp" required><br>
+  <label for="surf">Surface (ha) :</label>
+  <input type="number" id="surf" name="surf" min="1" max="100" value="7" required><br>
+  <label for="mail">Email :</label>
+  <input type="email" id="mail" name="mail" required><br>
+  <label>Mode :</label>
+  <input type="radio" id="auto" name="mode" value="auto" checked>
+  <label for="auto">Automatique</label>
+  <input type="radio" id="manu" name="mode" value="manuel">
+  <label for="manu">Manuel</label><br>
+  <label for="culture">Culture :</label>
+  <select id="culture" name="culture" required>
+    <option value="olivier">Olivier</option>
+    <option value="palmier">Palmier dattier</option><br>
+  <label for="capteur">Capteur :</label>
+  <input list="capteurs" id="capteur" name="capteur">
+  <datalist id="capteurs">
+    <option value="Humidité">
+    <option value="Température">
+  </datalist><br>
+  <label for="parcelle">Parcelle :</label>
+  <input type="text" id="parcelle" name="parcelle" pattern="P-[0-9]{2}" title="Ex : P-07" required><br>
+  <label for="remarque">Remarque :</label>
+  <textarea id="remarque" name="remarque"></textarea><br>
+  <input type="submit" value="Démarrer l'arrosage">
+</form>
