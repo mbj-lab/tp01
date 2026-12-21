@@ -1,0 +1,54 @@
+<!-- Mohamed ben jaafar|Dev101|N=5|Nom3=Ben-->
+<form action="recherche.php" method="get">
+  <label for="rech">Recherche :</label>
+  <input type="search" id="rech" name="recherche" required><br>
+
+  <label for="mat">Matériau :</label>
+  <input type="text" id="mat" name="materiau" list="liste-mat" required>
+  <datalist id="liste-mat">
+    <option value="Acier">
+    <option value="Béton">
+    <option value="Aluminium">
+  </datalist><br>
+
+  <input type="submit" value="Chercher">
+</form>
+
+<form action="essai.php" method="post" enctype="multipart/form-data">
+  <label for="charge">Charge appliquée (tonnes) :</label>
+  <input type="number" id="charge" name="charge" min="0" max="53" step="0.5"><br>
+
+  <label for="vib">Niveau de vibration :</label>
+  <input type="range" id="vib" name="vibration" min="0" max="100"><br>
+
+  <label for="couleur">Couleur du marquage :</label>
+  <input type="color" id="couleur" name="couleur"><br>
+
+  <label for="plan">Adresse du plan en ligne :</label>
+  <input type="url" id="plan" name="plan"><br>
+
+  <label for="rapport">Rapport d'essai :</label>
+  <input type="file" id="rapport" name="rapport"><br>
+
+  <label for="debut">Début de l'essai :</label>
+  <input type="datetime-local" id="debut" name="debut" required><br>
+
+  <label for="pause">Heure de pause :</label>
+  <input type="time" id="pause" name="pause"><br>
+
+  <label for="livraison">Livraison :</label>
+  <input type="week" id="livraison" name="livraison"><br>
+
+  <label for="revision">Prochaine révision :</label>
+  <input type="month" id="revision" name="revision"><br>
+
+  <label for="capteurs">Capteurs installés :</label>
+  <select id="capteurs" name="capteurs" size="4" multiple>
+    <option value="c1">Capteur 1</option>
+    <option value="c2">Capteur 2</option>
+    <option value="c3">Capteur 3</option>
+    <option value="c4">Capteur 4</option>
+  </select><br>
+
+  <input type="submit" value="Envoyer">
+</form>
