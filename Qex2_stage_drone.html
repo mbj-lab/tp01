@@ -1,0 +1,41 @@
+<!-- Mohamed ben jaafar|Dev101|N=5|Nom3=Ben-->
+<form action="inscription.php" method="post" enctype="multipart/form-data">
+  <label for="nom">Nom complet :</label>
+  <input type="text" id="nom" name="nom" size="30" placeholder="Ex : Nom Prénom" autofocus required><br>
+  <label for="centre">Centre :</label>
+  <input type="text" id="centre" name="centre" value="CMC Guelmim" readonly><br>
+  <label for="matricule">Matricule :</label>
+  <input type="text" id="matricule" name="matricule" pattern="[A-Z]{3}-[0-9]{2}" maxlength="6" title="Format : Ben-05" required><br>
+  <label for="email">Email :</label>
+  <input type="email" id="email" name="email" required><br>
+  <label for="mdp">Mot de passe :</label>
+  <input type="password" id="mdp" name="mdp" minlength="8" maxlength="16" required><br>
+  <label for="tel">Téléphone :</label>
+  <input type="tel" id="tel" name="tel" pattern="0[67]-[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{2}" placeholder="06-12-34-56-78" required><br>
+  <label for="naissance">Date de naissance :</label>
+  <input type="date" id="naissance" name="naissance" required><br>
+  <label>Sexe :</label>
+  <input type="radio" id="h" name="sexe" value="Homme" required>
+  <label for="h">Homme</label>
+  <input type="radio" id="f" name="sexe" value="Femme">
+  <label for="f">Femme</label><br>
+  <label for="niveau">Niveau :</label>
+  <select id="niveau" name="niveau">
+    <option value="technicien">Technicien</option>
+    <option value="ts" selected>Technicien spécialisé</option>
+    <option value="licence">Licence</option>
+  </select><br>
+  <label>Modules :</label>
+  <input type="checkbox" id="pilotage" name="modules" value="pilotage">
+  <label for="pilotage">Pilotage</label>
+  <input type="checkbox" id="carto" name="modules" value="cartographie">
+  <label for="carto">Cartographie</label>
+  <input type="checkbox" id="maint" name="modules" value="maintenance">
+  <label for="maint">Maintenance</label><br>
+  <label for="pieces">CIN + Diplôme :</label>
+  <input type="file" id="pieces" name="pieces" multiple required><br>
+  <label for="motivation">Motivation :</label>
+  <textarea id="motivation" name="motivation" rows="4" minlength="33" maxlength="300" required></textarea><br>
+  <input type="submit" value="Envoyer">
+  <input type="reset" value="Effacer">
+</form>
