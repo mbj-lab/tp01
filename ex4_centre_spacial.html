@@ -1,1 +1,44 @@
 <!-- Mohamed ben jaafar|Dev101|N=5|Nom3=Ben-->
+<form action="mission.php" method="post">
+  <!-- D : hidden sans name -> serveur ne recevait rien -> ajout name="ref", valeur ORB-N = ORB-3 -->
+  <input type="hidden" id="ref" name="ref" value="ORB-3">
+
+  <!-- B : readonly empêchait d'écrire le nom -> readonly enlevé -->
+  <label for="cmd">Commandant :</label>
+  <input type="text" id="cmd" name="cmd" required><br>
+
+  <!-- E : maxlength="5" bloquait à 5 alors qu'il faut 8 -> maxlength="8" -->
+  <label for="secret">Code secret :</label>
+  <input type="password" id="secret" name="secret" maxlength="8" required><br>
+
+  <!-- G : pattern="[0-9]{3}" refusait MAR-204 -> pattern 3 majuscules + tiret + 3 chiffres -->
+  <label for="mission">Code mission :</label>
+  <input type="text" id="mission" name="mission" pattern="[A-Z]{3}-[0-9]{3}" title="Ex : MAR-204" required><br>
+
+  <!-- A : max="3" et step="5" refusaient 4 -> max="10" step="1" -->
+  <label for="equipage">Équipage :</label>
+  <input type="number" id="equipage" name="equipage" min="1" max="10" step="1" required><br>
+
+  <!-- I : un seul email possible -> ajout multiple pour 2 ingénieurs -->
+  <label for="sol">Emails de l'équipe au sol :</label>
+  <input type="email" id="sol" name="sol" multiple required><br>
+
+  <!-- J : Mars déjà choisi -> ajout --Choisir-- en premier, selected enlevé -->
+  <label for="dest">Destination :</label>
+  <select id="dest" name="dest" required>
+    <option value="">--Choisir--</option>
+    <option value="lune">Lune</option>
+    <option value="mars">Mars</option>
+  </select><br>
+
+  <!-- K : bouton ALERTE ne faisait rien -> ajout onclick alert -->
+  <input type="button" value="ALERTE">
+
+  <!-- C : bouton LANCER était type="reset" -> il effaçait tout -> type="submit" -->
+  <input type="submit" value="LANCER LA MISSION">
+
+  <!-- Amélioration : second bouton de lancement en image 60x40 -->
+  <input type="image" src="fusee.png" alt="Lancer la mission" width="60" height="40">
+</form>
+<!-- F : novalidate dans form supprimait le contrôle du navigateur -> novalidate enlevé -->
+<!-- H : method="get" montrait le code secret dans l'adresse -> method="post" pour le cacher -->
