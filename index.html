@@ -9,10 +9,8 @@
 <body>
   <p><mark>Formulaire</mark></p>
 <form method="post" action="test.html">
-  <diV>
 <label for="med"> Your Name </label><br>
   <input id="med" type="text" name="text" required>
-  </diV>
   <div>
 <label for="sed"> Password </label><br>
   <input id="sed" type="password" name="password" required min="6" max="16"    >
@@ -20,6 +18,17 @@
   <input type="submit">
   <input type="reset">
 </form>
-    
+  <p>Your country..</p>
+    <form method="post" action="test.html">
+<input list="del" name="list">
+      <datalist id="del">
+        <option value="Mor">Morrcco</option>
+         <option value="Egy">Egypt</option>
+         <option value="USA">USA</option>
+         <option value="Bra">Brasi</option>
+      </datalist>
+
+      
+    </form>
 </body>
 </html>
