@@ -1,0 +1,69 @@
+<!-- Mohamed ben jaafar|Dev101|N=5|Nom3=Ben-->
+<form action="rapport.php" method="post" enctype="multipart/form-data">
+  <input type="hidden" name="reference" value="BASE-3">
+
+  <label for="nom">Nom agronome :</label>
+  <input type="text" id="nom" name="nom" placeholder="Nom agronome" required><br>
+
+  <label for="code">Code confidentiel :</label>
+  <input type="password" id="code" name="code" pattern="[A-Z]{3}[0-9]{2}-[0-9]{2}" title="Format : ALA03-42" placeholder="ALA03-42" required><br>
+
+  <label for="releve">Date et heure du relevé :</label>
+  <input type="datetime-local" id="releve" name="releve" required><br>
+
+  <label for="zone">Zone de la serre :</label>
+  <select id="zone" name="zone" required>
+    <option value="">--Choisir--</option>
+    <option value="1">Zone </option>
+    <option value="2">Zone </option>
+    <option value="3">Zone </option>
+    <option value="4">Zone </option>
+    <option value="5">Zone </option>
+  </select><br>
+
+  <label for="plante">Plante :</label>
+  <input type="text" id="plante" name="plante" list="plantes" required>
+  <datalist id="plantes">
+    <option value="Tomate">
+    <option value="Salade">
+    <option value="Pomme de terre">
+  </datalist><br>
+
+  <label for="temp">Température (-10 à 45) :</label>
+  <input type="number" id="temp" name="temperature" min="-10" max="45" required><br>
+
+  <label for="eau">Eau restante (litres) :</label>
+  <input type="number" id="eau" name="eau" step="5" required><br>
+
+  <label for="lum">Luminosité :</label>
+  <input type="range" id="lum" name="luminosite" min="0" max="100"><br>
+
+  <label for="couleur">Couleur des feuilles :</label>
+  <input type="color" id="couleur" name="couleur"><br>
+
+  <label>État général :</label>
+  <input type="radio" id="bon" name="etat" value="Bon" required>
+  <label for="bon">Bon</label>
+  <input type="radio" id="moy" name="etat" value="Moyen">
+  <label for="moy">Moyen</label>
+  <input type="radio" id="crit" name="etat" value="Critique">
+  <label for="crit">Critique</label><br>
+
+  <label>Pannes :</label>
+  <input type="checkbox" id="fuite" name="pannes" value="fuite">
+  <label for="fuite">Fuite</label>
+  <input type="checkbox" id="chauff" name="pannes" value="chauffage">
+  <label for="chauff">Chauffage</label>
+  <input type="checkbox" id="ecl" name="pannes" value="eclairage">
+  <label for="ecl">Éclairage</label><br>
+
+  <label for="photos">Photos :</label>
+  <input type="file" id="photos" name="photos" multiple><br>
+
+  <label for="obs">Observations :</label>
+  <textarea id="obs" name="observations" rows="4" required></textarea><br>
+
+  <input type="button" value="Consignes" onclick="alert('Vérifiez température, eau et pannes avant envoi')">
+  <input type="submit" value="Envoyer">
+  <input type="reset" value="Recommencer">
+</form>
