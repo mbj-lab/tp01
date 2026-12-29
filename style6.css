@@ -1,6 +1,4 @@
-/* Feuille de style additionnelle : style6.css */
-/* Exemple :
-section {
-  border-radius: 12px;
-}
-*/
+.box p { color: blue; }
+.container > ul > li { background-color: lightgray; }
+.box p + span { color: red; }
+.fin ~ span { color: orange; }
