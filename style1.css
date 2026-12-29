@@ -1,0 +1,9 @@
+[href^="tel:"] { color: green; font-weight: bold; }
+[href^="mailto:"] { color: purple; }
+[href$=".pdf"] { color: red; }
+[href*="urgence"] { background-color: yellow; }
+[title] { text-decoration: underline dotted; }
+[data-etat~="critique"] { background-color: pink; }
+[data-etat="ferme"] { color: gray; }
+[lang|="ar"] { direction: rtl; }
+[type="number"] { border: 2px solid blue; }
