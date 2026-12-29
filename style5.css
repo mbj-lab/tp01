@@ -1,6 +1,7 @@
-/* Feuille de style additionnelle : style5.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+article p { text-align: justify; color: dimgray; }
+article a { color: green; }
+section th, section td {
+    padding: 10px;
+    border: 1px solid black;
 }
-*/
+aside b { color: red; }
