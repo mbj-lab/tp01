@@ -1,0 +1,4 @@
+h2 + p { font-weight: bold; color: blue; }
+h3 + ul { background-color: lightblue; }
+p + p { margin-left: 30px; }
+label + input { border: 2px solid green; }
