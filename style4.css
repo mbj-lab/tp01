@@ -1,6 +1,16 @@
-/* Feuille de style additionnelle : style4.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+.menu > li {
+    color: blue;
+    border: 2px solid blue;
 }
-*/
+
+.menu ul li {
+    color: black;
+}
+
+.info > p {
+    background-color: yellow;
+}
+
+.info div p {
+    background-color: white;
+}
